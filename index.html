@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Djamila Nasuri</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Gradient Background Orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">NASURI<span class="dot">.</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#contact" class="btn-nav">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="greeting">Bonjour, je suis</span>
+                    <h1>Djamila<br><span class="highlight">Nasuri</span></h1>
+                    <p class="role">Étudiante en Génie Informatique & <br>Développeuse Web Passionnée</p>
+                    <p class="description">Je conçois des sites web modernes, dynamiques et adaptés à vos besoins.</p>
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn btn-primary">Voir mes Projets</a>
+                        <a href="#contact" class="btn btn-secondary">Me Contacter</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="djamila.JPG" alt="Portrait de Djamila Nasuri">
+                </div>
+            </div>
+        </section>
+
+        <section id="apropos" class="section">
+            <div class="container">
+                <h2 class="section-title">À propos de <span class="highlight">moi</span></h2>
+                <div class="apropos-container glass-card">
+                    <div class="image-wrapper">
+                        <img src="djamila.JPG" alt="Photo de Djamila Nasuri">
+                    </div>
+                    <div class="apropos-text">
+                        <h3>Qui suis-je ?</h3>
+                        <p>Je suis étudiante en <strong>génie informatique</strong>, passionnée par la création de sites
+                            web modernes et utiles. Originaire de la <strong>Guinée Équatoriale</strong>, j'apprends à
+                            coder depuis maintenant 2 ans.</p>
+                        <p>Le développement web m'a toujours fascinée par la diversité des langages et la possibilité de
+                            donner vie à des idées.</p>
+                        <a class="btn btn-primary btn-cv" href="CV.pdf" download target="_blank"><i
+                                class="fas fa-download"></i> Télécharger mon CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="section">
+            <div class="container">
+                <h2 class="section-title">Mes <span class="highlight">Projets</span></h2>
+                <div class="projets-grid">
+                    <!-- Projet 1 -->
+                    <div class="projet-card glass-card">
+                        <div class="projet-img">
+                            <img src="amour.jpg" alt="Capture MentzLove">
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="projet-content">
+                            <h3>MentzLove</h3>
+                            <p>Site de rencontre moderne et intuitif.</p>
+                            <a href="#" class="btn-link">Voir détails <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 -->
+                    <div class="projet-card glass-card">
+                        <div class="projet-img">
+                            <img src="banner.jpg" alt="Capture Salle de Sport">
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="projet-content">
+                            <h3>Fitness Club</h3>
+                            <p>Site vitrine pour une salle de sport.</p>
+                            <a href="#" class="btn-link">Voir détails <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 -->
+                    <div class="projet-card glass-card">
+                        <div class="projet-img">
+                            <img src="acc.jpg" alt="Capture Projet Espagnol">
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="projet-content">
+                            <h3>Projet Espagnol</h3>
+                            <p>Ressources pédagogiques pour l'apprentissage.</p>
+                            <a href="#" class="btn-link">Voir détails <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="competences" class="section">
+            <div class="container">
+                <h2 class="section-title">Mes <span class="highlight">Compétences</span></h2>
+                <ul class="skills-grid">
+                    <!-- Web Dev -->
+                    <li class="glass-card"><i class="fab fa-html5" style="color: #E34F26;"></i> <span>HTML5</span></li>
+                    <li class="glass-card"><i class="fab fa-css3-alt" style="color: #1572B6;"></i> <span>CSS3</span>
+                    </li>
+                    <li class="glass-card"><i class="fab fa-js" style="color: #F7DF1E;"></i> <span>JavaScript</span>
+                    </li>
+                    <li class="glass-card"><i class="fab fa-php" style="color: #777BB4;"></i> <span>PHP</span></li>
+
+                    <!-- Programming Languages -->
+                    <li class="glass-card"><i class="fab fa-java" style="color: #007396;"></i> <span>Java</span></li>
+                    <li class="glass-card"><i class="fab fa-python" style="color: #3776AB;"></i> <span>Python</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-code" style="color: #00599C;"></i> <span>C / C++</span></li>
+                    <li class="glass-card"><i class="fab fa-microsoft" style="color: #512BD4;"></i> <span>C# /
+                            .NET</span></li>
+
+                    <!-- Database & Analysis -->
+                    <li class="glass-card"><i class="fas fa-database" style="color: #4479A1;"></i> <span>MySQL</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-server" style="color: #00C853;"></i> <span>NoSQL</span></li>
+                    <li class="glass-card"><i class="fas fa-leaf" style="color: #47A248;"></i> <span>MongoDB</span></li>
+                    <li class="glass-card"><i class="fas fa-project-diagram" style="color: #F08705;"></i> <span>Merise &
+                            UML</span></li>
+
+                    <!-- Systems & Tools -->
+                    <li class="glass-card"><i class="fab fa-linux" style="color: #FCC624;"></i> <span>Linux
+                            Ubuntu</span></li>
+                    <li class="glass-card"><i class="fab fa-windows" style="color: #00A4EF;"></i> <span>Windows
+                            Server</span></li>
+                    <li class="glass-card"><i class="fas fa-shield-alt" style="color: #D32F2F;"></i> <span>Sécurité
+                            Info</span></li>
+                    <li class="glass-card"><i class="fas fa-users-cog" style="color: #0052CC;"></i> <span>Agile
+                            SCRUM</span></li>
+
+                    <!-- IDEs & Softwares -->
+                    <li class="glass-card"><i class="fas fa-laptop-code" style="color: #007ACC;"></i> <span>VS
+                            Code</span></li>
+                    <li class="glass-card"><i class="fas fa-code-branch" style="color: #5C2D91;"></i> <span>Visual
+                            Studio</span></li>
+                    <li class="glass-card"><i class="fas fa-cube" style="color: #1B6AC6;"></i> <span>Netbeans</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-terminal" style="color: #21D789;"></i> <span>PyCharm</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-book-open" style="color: #F37626;"></i> <span>Jupyter</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-circle-notch" style="color: #44A833;"></i>
+                        <span>Anaconda</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-server" style="color: #FF0066;"></i> <span>WampServer</span>
+                    </li>
+                    <li class="glass-card"><i class="fas fa-database" style="color: #E6B800;"></i> <span>SSMS</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contactez-<span class="highlight">moi</span></h2>
+                <div class="contact-wrapper glass-card">
+                    <form method="post" action="https://formspree.io/f/xojjvpaz" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="nom" required placeholder=" ">
+                            <label>Votre nom</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" required placeholder=" ">
+                            <label>Votre email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" required placeholder=" " rows="5"></textarea>
+                            <label>Votre message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Envoyer le message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-socials">
+                <a href="mailto:djamilamentz28@icloud.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+22606400909" title="Téléphone"><i class="fas fa-phone"></i></a>
+                <a href="https://wa.me/22606400909" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.google.com/maps/place/ouagadougou,+Burkina+Faso" target="_blank"
+                    title="Localisation"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+            <p>&copy; 2025 NASURI MENTZ Djamila Lwanga. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.toggle('is-active');
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
